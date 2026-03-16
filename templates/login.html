@@ -1,0 +1,7 @@
+<h2>Connexion</h2>
+<form method="POST">
+    {% csrf_token %}
+    <label>Username:</label><input type="text" name="username"><br>
+    <label>Password:</label><input type="password" name="password"><br>
+    <input type="submit" value="Se connecter">
+</form>
